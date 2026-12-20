@@ -1,0 +1,10 @@
+[project]
+name = "my-robot-agent"
+version = "0.1.0"
+description = "OpenAI agent loop for an SO-101 arm through RUA, with ArUco tag detection"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "hebbian-rua[openai]>=0.3.0",
+    "opencv-python-headless>=5.1.0.95",
+]
